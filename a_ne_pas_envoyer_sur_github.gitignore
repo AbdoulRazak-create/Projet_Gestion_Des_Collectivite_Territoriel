@@ -1,0 +1,12 @@
+# Ignorer les dossiers de build et de distribution
+/build/
+/dist/
+
+# Ignorer les fichiers spécifiques à NetBeans
+/nbproject/private/
+/nb-configuration.xml
+
+# Autres fichiers temporaires ou logs
+*.log
+*.jar
+*.class
